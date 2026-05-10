@@ -1,0 +1,79 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import '../styles/themes.css';
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--body);
+  font-family: var(--font-body, 'Jost', sans-serif);
+  font-size: var(--text-base);
+  line-height: 1.6;
+  min-height: 100vh;
+  position: relative;
+}
+
+h1, h2, h3, h4 {
+  color: var(--ink);
+  font-family: var(--font-display, 'Fraunces', serif);
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+input[type="range"] {
+  accent-color: var(--accent);
+  cursor: pointer;
+  width: 100%;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  outline: none;
+  padding: 8px 12px;
+  transition: border-color 0.15s;
+}
+
+input[type="text"]:focus,
+select:focus {
+  border-color: var(--accent);
+}
+
+code, pre, .mono {
+  font-family: var(--font-mono, 'JetBrains Mono', monospace);
+  font-size: var(--mono-base);
+  letter-spacing: 0.04em;
+}
+
+.tag {
+  font-family: var(--font-mono, monospace);
+  font-size: var(--mono-sm);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* Utility: no-scrollbar */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

@@ -1,0 +1,422 @@
+/* ─── Shared tokens ─────────────────────────────────────────── */
+:root {
+  --topbar-h: 56px;
+  --max-w: 1100px;
+  --nav-h: 52px;
+  --section-gap: 56px;
+  --text-xs: 11px;
+  --text-sm: 13px;
+  --text-base: 15.5px;
+  --text-lg: 17px;
+  --text-xl: 24px;
+  --text-2xl: clamp(32px, 5.5vw, 58px);
+  --mono-sm: 10px;
+  --mono-base: 12px;
+  --transition-speed: 200ms;
+}
+
+/* ─── CLEAN — warm editorial ────────────────────────────────── */
+[data-theme="clean"] {
+  --bg: #F4F1EA;
+  --surface: #FFFFFF;
+  --card: #FAFAF7;
+  --ink: #14110D;
+  --body: #3A3530;
+  --muted: #8B847A;
+  --border: #E5DFD0;
+  --border-hi: #D4CCB8;
+  --accent: #E8654A;
+  --accent-soft: #FFF1EC;
+  --concept: #1E3A8A;
+  --concept-soft: #ECF0FB;
+  --connect: #B45309;
+  --connect-soft: #FEF3C7;
+  --success: #166534;
+  --success-soft: #DCFCE7;
+  --danger: #B91C1C;
+  --danger-soft: #FEE2E2;
+  --glow: none;
+  --shadow: 0 2px 12px rgba(20,17,13,0.08), 0 1px 3px rgba(20,17,13,0.05);
+  --shadow-lg: 0 8px 32px rgba(20,17,13,0.12), 0 2px 8px rgba(20,17,13,0.06);
+  --font-display: 'Fraunces', serif;
+  --font-body: 'Jost', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  --radius: 12px;
+  --radius-sm: 6px;
+  --radius-lg: 20px;
+  --transition-speed: 220ms;
+}
+
+/* ─── FUTURISTIC — cyberpunk HUD ────────────────────────────── */
+[data-theme="futuristic"] {
+  --bg: #030B17;
+  --surface: #071020;
+  --card: #0A1628;
+  --ink: #D0E8FF;
+  --body: #6B9FCC;
+  --muted: #3D6280;
+  --border: rgba(0, 196, 255, 0.14);
+  --border-hi: rgba(0, 196, 255, 0.4);
+  --accent: #00C4FF;
+  --accent-soft: rgba(0, 196, 255, 0.07);
+  --concept: #00C4FF;
+  --concept-soft: rgba(0, 196, 255, 0.07);
+  --connect: #9D4EDD;
+  --connect-soft: rgba(157, 78, 221, 0.08);
+  --success: #00FF94;
+  --success-soft: rgba(0, 255, 148, 0.08);
+  --danger: #FF6B35;
+  --danger-soft: rgba(255, 107, 53, 0.08);
+  --glow: 0 0 20px rgba(0, 196, 255, 0.15);
+  --shadow: 0 0 20px rgba(0,196,255,0.12), 0 0 60px rgba(0,196,255,0.04);
+  --shadow-lg: 0 0 40px rgba(0,196,255,0.2), 0 0 80px rgba(0,196,255,0.06);
+  --font-display: 'Exo 2', sans-serif;
+  --font-body: 'Jost', sans-serif;
+  --font-mono: 'Space Mono', monospace;
+  --radius: 4px;
+  --radius-sm: 2px;
+  --radius-lg: 6px;
+  --transition-speed: 120ms;
+}
+
+/* ─── PLAYFUL — joyful learning ────────────────────────────── */
+[data-theme="playful"] {
+  --bg: #FFF0E8;
+  --surface: #FFFFFF;
+  --card: #FFFCF7;
+  --ink: #2D1B0E;
+  --body: #5C4A3A;
+  --muted: #9A8878;
+  --border: #F0E4D4;
+  --border-hi: #E0CEB8;
+  --accent: #FF6B35;
+  --accent-soft: #FFF0E8;
+  --concept: #7C3AED;
+  --concept-soft: #F3EEFF;
+  --connect: #059669;
+  --connect-soft: #ECFDF5;
+  --success: #16A34A;
+  --success-soft: #DCFCE7;
+  --danger: #DC2626;
+  --danger-soft: #FEE2E2;
+  --glow: none;
+  --shadow: 4px 4px 0px #E0CEB8;
+  --shadow-lg: 6px 6px 0px #D4B8A0;
+  --font-display: 'Baloo 2', cursive;
+  --font-body: 'Nunito', sans-serif;
+  --font-mono: 'Fira Code', monospace;
+  --radius: 20px;
+  --radius-sm: 12px;
+  --radius-lg: 32px;
+  --transition-speed: 300ms;
+}
+
+/* ─── FOCUS — deep work mode ────────────────────────────────── */
+[data-theme="focus"] {
+  --bg: #111118;
+  --surface: #1C1C28;
+  --card: #222235;
+  --ink: #E8E7F0;
+  --body: #8E8CA8;
+  --muted: #4A4860;
+  --border: rgba(140, 138, 165, 0.1);
+  --border-hi: rgba(140, 138, 165, 0.2);
+  --accent: #A78BFA;
+  --accent-soft: rgba(167, 139, 250, 0.08);
+  --concept: #A78BFA;
+  --concept-soft: rgba(167, 139, 250, 0.06);
+  --connect: #60A5FA;
+  --connect-soft: rgba(96, 165, 250, 0.06);
+  --success: #6EE7B7;
+  --success-soft: rgba(110, 231, 183, 0.07);
+  --danger: #FCA5A5;
+  --danger-soft: rgba(252, 165, 165, 0.07);
+  --glow: none;
+  --shadow: none;
+  --shadow-lg: none;
+  --font-display: 'Outfit', sans-serif;
+  --font-body: 'Outfit', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  --radius: 8px;
+  --radius-sm: 4px;
+  --radius-lg: 12px;
+  --transition-speed: 180ms;
+}
+
+/* ══════════════════════════════════════════════════════════════
+   THEME-SPECIFIC BACKGROUND EFFECTS
+══════════════════════════════════════════════════════════════ */
+
+/* Futuristic: grid + radial glows */
+[data-theme="futuristic"] body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(0, 196, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 196, 255, 0.03) 1px, transparent 1px);
+  background-size: 48px 48px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+[data-theme="futuristic"] body::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 70% 50% at 20% 0%, rgba(0, 196, 255, 0.08) 0%, transparent 60%),
+    radial-gradient(ellipse 50% 40% at 80% 100%, rgba(157, 78, 221, 0.08) 0%, transparent 60%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Futuristic: scanline overlay */
+[data-theme="futuristic"] .scanlines::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 2px,
+    rgba(0, 0, 0, 0.15) 2px,
+    rgba(0, 0, 0, 0.15) 4px
+  );
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Playful: colorful blob background */
+[data-theme="playful"] body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 40% 40% at 10% 20%, rgba(255, 107, 53, 0.08) 0%, transparent 60%),
+    radial-gradient(ellipse 40% 40% at 90% 80%, rgba(124, 58, 237, 0.08) 0%, transparent 60%),
+    radial-gradient(ellipse 30% 30% at 50% 50%, rgba(5, 150, 105, 0.05) 0%, transparent 60%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Focus: subtle noise texture */
+[data-theme="focus"] body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.03'/%3E%3C/svg%3E");
+  background-size: 200px 200px;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.4;
+}
+
+/* ══════════════════════════════════════════════════════════════
+   THEME-SPECIFIC CARD/PANEL SHAPES
+══════════════════════════════════════════════════════════════ */
+
+/* Clean: warm soft shadow */
+[data-theme="clean"] .theme-card {
+  box-shadow: var(--shadow);
+  border: 1px solid var(--border);
+}
+
+[data-theme="clean"] .theme-card:hover {
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-1px);
+}
+
+/* Futuristic: angular clip-path HUD panels */
+[data-theme="futuristic"] .theme-card {
+  clip-path: polygon(
+    0 0, calc(100% - 14px) 0, 100% 14px,
+    100% 100%, 14px 100%, 0 calc(100% - 14px)
+  );
+  border: 1px solid var(--border-hi);
+  box-shadow: var(--shadow), inset 0 0 40px rgba(0,196,255,0.02);
+  position: relative;
+}
+
+[data-theme="futuristic"] .theme-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--accent), transparent);
+  opacity: 0.6;
+}
+
+/* Playful: cartoon offset shadow */
+[data-theme="playful"] .theme-card {
+  border: 2px solid var(--border-hi);
+  box-shadow: var(--shadow);
+  transition: box-shadow var(--transition-speed), transform var(--transition-speed);
+}
+
+[data-theme="playful"] .theme-card:hover {
+  box-shadow: var(--shadow-lg);
+  transform: translate(-1px, -1px);
+}
+
+/* Focus: borderless, ultra-clean */
+[data-theme="focus"] .theme-card {
+  border: 1px solid var(--border);
+  box-shadow: none;
+}
+
+/* ══════════════════════════════════════════════════════════════
+   THEME-SPECIFIC TOPBAR
+══════════════════════════════════════════════════════════════ */
+
+[data-theme="futuristic"] .theme-topbar {
+  border-bottom: 1px solid var(--border-hi);
+  background: rgba(3, 11, 23, 0.92) !important;
+  backdrop-filter: blur(12px);
+}
+
+[data-theme="futuristic"] .theme-topbar::after {
+  content: '';
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--accent) 30%, var(--connect) 70%, transparent);
+  opacity: 0.5;
+}
+
+[data-theme="playful"] .theme-topbar {
+  border-bottom: 2px solid var(--border-hi);
+  border-radius: 0 0 var(--radius) var(--radius);
+}
+
+[data-theme="focus"] .theme-topbar {
+  border-bottom: none;
+  background: var(--bg) !important;
+}
+
+/* ══════════════════════════════════════════════════════════════
+   THEME-SPECIFIC BUTTONS
+══════════════════════════════════════════════════════════════ */
+
+[data-theme="futuristic"] .theme-btn-primary {
+  background: transparent !important;
+  border: 1px solid var(--accent) !important;
+  color: var(--accent) !important;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-family: var(--font-mono) !important;
+  font-size: 11px !important;
+  clip-path: polygon(0 0, calc(100% - 8px) 0, 100% 8px, 100% 100%, 8px 100%, 0 calc(100% - 8px));
+  box-shadow: 0 0 12px rgba(0,196,255,0.2), inset 0 0 12px rgba(0,196,255,0.05);
+}
+
+[data-theme="futuristic"] .theme-btn-primary:hover {
+  background: rgba(0,196,255,0.1) !important;
+  box-shadow: 0 0 24px rgba(0,196,255,0.4), inset 0 0 24px rgba(0,196,255,0.08) !important;
+}
+
+[data-theme="playful"] .theme-btn-primary {
+  background: linear-gradient(135deg, var(--accent), #FF8C5A) !important;
+  border: none !important;
+  box-shadow: 0 4px 15px rgba(255,107,53,0.4), var(--shadow) !important;
+  font-size: 15px !important;
+  font-weight: 700 !important;
+}
+
+[data-theme="playful"] .theme-btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(255,107,53,0.5), var(--shadow-lg) !important;
+}
+
+[data-theme="focus"] .theme-btn-primary {
+  background: var(--accent) !important;
+  border: none !important;
+  font-weight: 400 !important;
+  letter-spacing: 0.02em;
+  opacity: 0.9;
+}
+
+[data-theme="focus"] .theme-btn-primary:hover {
+  opacity: 1;
+}
+
+/* ══════════════════════════════════════════════════════════════
+   FUTURISTIC: BLINKING CURSOR, DATA READOUTS
+══════════════════════════════════════════════════════════════ */
+
+[data-theme="futuristic"] .blink::after {
+  content: '_';
+  animation: blink 1s step-end infinite;
+  color: var(--accent);
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+[data-theme="futuristic"] .hud-label {
+  font-family: var(--font-mono);
+  font-size: var(--mono-sm);
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  opacity: 0.7;
+}
+
+/* ══════════════════════════════════════════════════════════════
+   SCROLLBAR
+══════════════════════════════════════════════════════════════ */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--border-hi); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--muted); }
+
+/* ══════════════════════════════════════════════════════════════
+   RESPONSIVE
+══════════════════════════════════════════════════════════════ */
+
+html { scroll-behavior: smooth; }
+
+.section-body {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  align-items: start;
+}
+
+@media (max-width: 720px) {
+  .section-body { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 480px) {
+  :root { --section-gap: 32px; }
+}
+
+/* ══════════════════════════════════════════════════════════════
+   KEYFRAME ANIMATIONS
+══════════════════════════════════════════════════════════════ */
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 12px rgba(0,196,255,0.3); }
+  50% { box-shadow: 0 0 28px rgba(0,196,255,0.6); }
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% center; }
+  100% { background-position: 200% center; }
+}
+
+@keyframes spin-slow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+[data-theme="futuristic"] .animate-pulse-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
